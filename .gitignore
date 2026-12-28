@@ -1,0 +1,19 @@
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.idea/
+.vscode/
+*.swp
+
+# Secrets et environnement (ne jamais versionner)
+.env
+.env.*
+*.pem
+*.key
+
+# Divers
+node_modules/
+*.log
+tmp/
